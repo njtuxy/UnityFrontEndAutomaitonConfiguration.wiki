@@ -18,5 +18,5 @@
    
 4. Now the Xcode project is "calabashed", with a valid provisioning profile and code sign identity, it can be built to a iPad file and installed onto a provisioned device. 
 
-5. Next step is testing, follow the calabash-ios readme to find how to add the first test, and one running example is [here](https://github.com/njtuxy/Mavel_Feature_Tests).
+5. Now there is a running app on the physical device, the next step is testing, follow the calabash-ios readme to find how to add the first test, and one running example is [here](https://github.com/njtuxy/Mavel_Feature_Tests).
 
